@@ -10,11 +10,15 @@
         "properties": {
           "in_OrchestratorQueueName": {
             "type": "string",
-            "description": "Allows the Orchestrator queue name to be passed as an argument, instead of only being defined in the configuration file."
+            "description": "Allows the Orchestrator queue name to be passed as an argument, instead of only being defined in the configuration file.",
+            "x-default-expression": "\"Agentic Email Sorting\"",
+            "default": "Agentic Email Sorting"
           },
           "in_OrchestratorQueueFolder": {
             "type": "string",
-            "description": "Allows the Orchestrator folder name where the queue is created to be passed as an argument, instead of only being defined in the configuration file."
+            "description": "Allows the Orchestrator folder name where the queue is created to be passed as an argument, instead of only being defined in the configuration file.",
+            "x-default-expression": "\"IT_DEV\"",
+            "default": "IT_DEV"
           }
         },
         "required": []
